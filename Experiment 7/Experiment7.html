@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Experiment 7 : Array Object</title>
+<link rel="stylesheet" href="Experiment7.css">
+</head>
+<body>
+  
+
+  
+  
+
+ <h1>Shardul Bramhanathkar</h1>
+    <h1>42310 P6 BE 6</h1>
+    <h2>Experiment 7 : Array Object</h2>
+
+    <div class="row">
+      <input type="number" id="sizeInput" placeholder="Enter array size (natural number)" />
+      <button onclick="setSize()">Set Size</button>
+    </div>
+
+    <div id="addSection" class="row" style="display:none;">
+      <input type="text" id="valueInput" placeholder='Enter value (e.g: [1,2], {"a":10})'/>
+      <button onclick="appendElement()">Add Element</button>
+      <div class="hint">Use valid JSON for arrays/objects, plain text works too</div>
+    </div>
+
+    <div id="checkSection" class="row" style="display:none;">
+      <input type="number" id="indexInput" placeholder="Enter index to check"/>
+      <button onclick="checkIfArray()">Check If Array</button>
+    </div>
+
+    <div class="output" id="output"></div>
+
+
+  
+</body>
+<script src="Experiment7.js">
+   
+  </script>
+</html>

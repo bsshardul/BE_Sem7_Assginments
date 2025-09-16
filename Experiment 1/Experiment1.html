@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 1</title>
+      <link rel="stylesheet" href="Experiment1.css">
+</head>
+<body>
+    <h1>Shardul Bramhanathkar</h1>
+    <h1>42310 P6 BE 6</h1>
+    <h1>Area of Shapes</h1>
+    
+    <hr>
+   
+    <h2>Triangle</h2>
+     <div id="divCenter"> 
+    <h3>Side A: <input id="sideA" type="number"></input></h3>
+    <h3>Side B: <input id="sideB" type="number"></input></h3>
+    <h3>Side C: <input id="sideC" type="number"></input></h3>
+    <h3 id="areaT">Area of Triangle:</h3>
+    <div class="btn-group">
+    <button onclick="areaofTriangle()">Submit</button>
+    <button onclick="reset('triangle')">Reset</button>
+</div>
+
+    <hr>
+       </div>
+    <h2>Circle</h2>
+    <div id="divCenter"> 
+    <h3>Radius of Circle: <input id="radiusC" type="number"></input></h3>
+    <h3 id="areaC">Area of Circle:</h3>
+    <div class="btn-group">
+   <button onclick="areaOfCircle()">Submit</button>
+    <button onclick="reset('circle')">Reset</button>
+</div>
+
+    
+    <hr>
+    </div>
+    <h2>Square</h2>
+    <div id="divCenter"> 
+    <h3>Length of Square: <input id="sideS" type="number"></input></h3>
+    <h3 id="areaS">Area of Square:</h3>
+   
+    <div class="btn-group">
+   <button onclick="areaOfSquare()">Submit</button>
+    <button onclick="reset('square')">Reset</button>
+</div>
+    <hr>
+    </div>
+    <h2>Rectangle</h2>
+    <div id="divCenter"> 
+    <h3>Length of Rectangle: <input id="lengthR" type="number"></input></h3>
+    <h3>Breadth of Rectangle: <input id="breadthR" type="number"></input></h3>
+    <h3 id="areaR">Area of Rectangle:</h3>
+   
+    <div class="btn-group">
+    <button onclick="areaOfRectangle()">Submit</button>
+    <button onclick="reset('rectangle')">Reset</button>
+</div>
+    <hr>
+    </div>
+</body>
+<script src="Experiment1.js"></script>
+</html>
