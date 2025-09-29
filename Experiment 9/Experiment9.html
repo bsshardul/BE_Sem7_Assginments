@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Experiment 9</title>
+<link rel="stylesheet" href="Experiment9.css">
+   
+</style>
+</head>
+<body>
+    <h1>Shardul Bramhanathkar</h1>
+    <h1>42310 P6 BE 6</h1>
+   
+<h1>Student Information Form</h1>
+
+
+<form id="studentForm">
+    <label>Name:</label>
+    <input type="text" id="name" />
+    <div id="nameError" class="error"></div>
+
+    <label>Address:</label>
+    <input type="text" id="address" />
+    <div id="addressError" class="error"></div>
+
+    <label>City:</label>
+    <input type="text" id="city" />
+    <div id="cityError" class="error"></div>
+
+    <label>State:</label>
+    <input type="text" id="state" />
+    <div id="stateError" class="error"></div>
+
+    <label>Gender:</label>
+    <select id="gender">
+        <option value="">Select</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+    </select>
+    <div id="genderError" class="error"></div>
+
+    <label>Email:</label>
+    <input type="text" id="email" />
+    <div id="emailError" class="error"></div>
+
+    <label>Mobile Number:</label>
+    <input type="text" id="mobile" />
+    <div id="mobileError" class="error"></div>
+
+    <button type="button" onclick="submitForm()">Submit</button>
+</form>
+
+<div id="result" class="success"></div>
+
+<script src="Experiment9.js">
+    
+</script>
+</body>
+</html>
