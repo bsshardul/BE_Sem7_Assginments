@@ -1,23 +1,19 @@
-const nameBlock = document.getElementById("nameBlock");
-const body = document.body;
-const batchInput = document.getElementById("batchInput");
+const name_ele = document.getElementById("name");
+    const body = document.getElementById("body");
+    const input = document.getElementById('input');
 
-// Mouseover / mouseout for Name
-nameBlock.addEventListener("mouseover", () => {
-    body.style.backgroundColor = "#ffeaa7";
-    nameBlock.style.backgroundColor = "#ffeaa7";
-});
+    name_ele.addEventListener('mouseover', function() {
+      body.style.backgroundColor = 'yellow';
+      name.style.backgroundColor = 'cyan';
+    });
 
-nameBlock.addEventListener("mouseout", () => {
-    body.style.backgroundColor = "#f4f4f9";
-    nameBlock.style.backgroundColor = "#fff";
-});
-
-// Focus / blur for Batch input
-batchInput.addEventListener("focus", () => {
-    body.style.backgroundColor = "#fab1a0";
-});
-
-batchInput.addEventListener("blur", () => {
-    body.style.backgroundColor = "#f4f4f9";
-});
+    name_ele.addEventListener('mouseout', function() {
+      body.style.backgroundColor = 'magenta';
+      name.style.backgroundColor ='green';
+    });
+    input.addEventListener("focus", function(){
+        body.style.backgroundColor = 'orange';
+    });
+    input.addEventListener("blur" , function(){
+        body.style.backgroundColor = 'cyan';
+    })
